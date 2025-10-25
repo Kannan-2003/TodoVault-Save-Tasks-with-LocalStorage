@@ -1,0 +1,42 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color:#FFDBB6;
+    color: #FFF2EF;
+     font-family: 'Fira Code', monospace;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    width: 500px;
+    height: 500px;
+    background-color:#1A2A4F;
+    align-items: center;
+    padding-top: 25px;
+    border-radius: 5px;
+}
+input{
+    width: 300px;
+    height: 35px;
+    border-radius: 5px;
+    padding-left: 30px;
+    font-weight: bolder;
+}
+button{
+    width: 100px;
+    height: 40px;
+    border-radius: 5px;
+    background-color:#FFDBB6;
+    color: black;
+    font-weight: bolder;
+    cursor: pointer;
+    transition: 0.2s;
+}
